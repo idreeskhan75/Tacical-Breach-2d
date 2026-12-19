@@ -1,0 +1,6 @@
+{
+  "name": "Tactical Breach 2D",
+  "description": "2D tactical arena shooter inspired by Counter-Strike featuring realistic military vector graphics, 20 escalating bot waves, sprawling multi-tiered cavern map, weapon/medkit drops, and the Wave 7 Juggernaut boss.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
